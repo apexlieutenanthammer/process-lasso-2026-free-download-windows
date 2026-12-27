@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Process Lasso 2026 logo" width="96"></p>
 <h1 align="center">Process Lasso 2026</h1>
 <p align="center">Real-time CPU optimization for Windows: ProBalance keeps the desktop responsive and permanent rules pin affinities, priorities and power plans per process</p>
+<p align="center"><b>Process Lasso 2026 19.2.0.40 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ Yes, mainly by stopping background tasks from stealing cycles and by pinning a g
 Some rules touch processes owned by other users or switch power plans, which needs elevated rights. Running the tray app as administrator with a scheduled task at logon is the usual setup.
 
 </details>
+
+<details>
+<summary>Where can I download Process Lasso 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Process Lasso 2026 19.2.0.40 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: process lasso 2026 free download, process lasso 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
