@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Process Lasso 2026 is Bitsum's process optimizer, build 19.2.0.40, published on 6 December 2026. It does two things that Task Manager does not: it watches CPU contention in real time and steps in before a runaway background process makes the whole machine stutter, and it lets you write rules that stick to a program every time it launches. The installer is 4.1 MB on x86-64, and there are x86 and Windows on ARM builds of the same version.
@@ -27,7 +27,7 @@ The app is free to use indefinitely with a subset of features; the Pro licence a
 ![Process Lasso rules editor showing per-process affinity, CPU sets, priority class and watchdog rule columns](screenshots/process-lasso-2026-2.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the Process Lasso 2026 19.2.0.
 Independent build. This Windows package is assembled by independent maintainers; Bitsum LLC did not publish or endorse it. Process Lasso and ProBalance are trademarks of Bitsum LLC. Provided as is, no warranty.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
