@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Process Lasso 2026 logo" width="96"></p>
 <h1 align="center">Process Lasso 2026</h1>
 <p align="center">Real-time CPU optimization for Windows: ProBalance keeps the desktop responsive and permanent rules pin affinities, priorities and power plans per process</p>
-<p align="center"><b>Process Lasso 2026 19.2.0.40 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Process Lasso 2026 19.2.0.40 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-19.2.0.40-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ The app is free to use indefinitely with a subset of features; the Pro licence a
 
 ## Screenshots
 
-![Process Lasso main window with the CPU, memory and responsiveness graph above the process list and rules column](screenshots/process_lasso_main_window.png)
+![Process Lasso main window with the CPU, memory and responsiveness graph above the process list and rules column](screenshots/process-lasso-2026-1.png)
 
-![Process Lasso rules editor showing per-process affinity, CPU sets, priority class and watchdog rule columns](screenshots/process_lasso_rules_view.png)
+![Process Lasso rules editor showing per-process affinity, CPU sets, priority class and watchdog rule columns](screenshots/process-lasso-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **ProBalance:** Watches for processes that hog the CPU and temporarily lowers their priority, so typing, scrolling and audio keep working under load. Priority is restored once the spike ends, and ProBalance Insights logs every action it took and when.
-
 - **Permanent CPU affinity and CPU sets:** Assign a program to specific cores once and the rule applies on every launch. CPU Sets are a softer version that lets Windows prefer cores without hard limits, and named affinity presets make per-CCD layouts on Ryzen and Core Ultra systems quick to switch.
-
 - **Priority and Efficiency Mode rules:** Pin process priority classes, enforce them through the registry when needed, and control Windows 11 Efficiency Mode per process. The rules table also covers I/O priority, GPU priority and CPU preference.
-
 - **Power plan automation:** Performance Mode switches to the Bitsum Highest Performance plan while demanding apps run. IdleSaver drops to a low-power plan when you leave the desk and goes back on the first input. Keep Awake prevents sleep for a set time or while chosen processes are running.
-
 - **CPU Limiter and Instance Balancer:** CPU Limiter caps a process when it passes a threshold you set instead of letting it eat every core. Instance Balancer spreads cores across multiple instances of the same application, which is useful for render nodes and multi-box game clients.
-
 - **Watchdog rules:** Trigger an action when a process hits a CPU, memory or time threshold: lower priority, trim, restart or terminate it. Configuration profiles can switch automatically based on time, processes or system load.
-
 - **Group Extender:** Lets processor-group-unaware applications use more than 64 logical processors, which matters on dual-socket workstations and high-core-count Threadripper systems.
-
 - **Audit and monitoring:** The main window graphs CPU, GPU, memory and a continuously measured responsiveness score next to the live process list. The Audit log records process launches and selected system activity, and the Widgets view puts a compact monitor in the tray.
 
-## How it works
+## What's new in 19.2.0.40
+
+- **ProBalance**
+- **Permanent CPU affinity and CPU sets**
+- **Priority and Efficiency Mode rules**
+- **Power plan automation**
+
+## How to install
 
 1. Press the download button on this page and save the installer for your architecture from the landing page, then run the signed setup and let it start the tray icon at logon.
 2. Open Process Lasso. The main window lists processes with their rules, priority class, CPU affinity and live CPU use, above a graph of CPU, GPU, memory and responsiveness.
@@ -125,6 +128,13 @@ Independent build. This Windows package is assembled by independent maintainers;
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: process lasso 2026 · process lasso 2026 free download · process lasso 2026 full version · process lasso 2026 offline installer · process lasso 2026 windows 11 · process lasso 2026 windows 10 · process lasso 2026 setup · process lasso 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
