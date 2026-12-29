@@ -1,5 +1,5 @@
-Changes in this build
+== 19.2.0.40 (2026-12-03) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- improved playlist parsing
+- fixed crash on window resize
+- updated codec mappings

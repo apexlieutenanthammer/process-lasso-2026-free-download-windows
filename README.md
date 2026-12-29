@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Process Lasso 2026 logo" width="96"></p>
 <h1 align="center">Process Lasso 2026</h1>
 <p align="center">Real-time CPU optimization and process automation for Windows, with ProBalance, persistent rules, watchdog actions and power plan control</p>
+<p align="center"><b>Process Lasso 2026 19.2.0.40 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Proprietary-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-19.2.0.40-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,33 +22,34 @@ It supports Windows 7 through Windows 11 and Windows Server 2012 to 2025, is tra
 
 ## Screenshots
 
-![Process Lasso main window on Windows with CPU and memory graphs, process list and actions log](screenshots/process_lasso_2026_main_window.png)
+![Process Lasso main window on Windows with CPU and memory graphs, process list and actions log](screenshots/process-lasso-2026-4.png)
 
-![Process Lasso CPU affinity dialog listing CPUs for a named affinity preset](screenshots/process_lasso_2026_cpu_affinity_dialog.png)
+![Process Lasso CPU affinity dialog listing CPUs for a named affinity preset](screenshots/process-lasso-2026-3.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **ProBalance:** Temporarily lowers the priority of background processes that monopolize the CPU, then restores it, which keeps input and the foreground app responsive under load.
-
 - **Persistent rules:** Store CPU affinity, CPU sets, priority class, I/O priority, Efficiency Mode and other settings per process or on a wildcard match so they apply every time the process launches.
-
 - **CPU Limiter and Instance Balancer:** Cap a process's CPU use once it crosses a threshold, or spread cores evenly across multiple instances of the same application.
-
 - **Watchdog rules:** Trigger an action such as lower priority or terminate when a matched process reaches a CPU, memory or other threshold.
-
 - **Performance Mode and power plans:** Switch to the Bitsum Highest Performance plan while demanding applications run, use IdleSaver to drop to a power-saving plan when idle, and keep the PC awake with Keep Awake.
-
 - **Responsiveness metric:** A continuously measured responsiveness score appears in the graph and the tray, which makes it visible whether tuning actually improved the desktop.
-
 - **Group Extender:** Lets applications that are unaware of Windows processor groups use the full CPU on high-core-count machines.
-
 - **Activity audit log:** Records process launches and the adjustments made by the governor, so each priority or affinity change can be traced to a rule or to ProBalance.
 
-## How it works
+## What's new in 19.2.0.40
+
+- **ProBalance**
+- **Persistent rules**
+- **CPU Limiter and Instance Balancer**
+- **Watchdog rules**
+
+## How to install
 
 1. Press the download button on this page and save the Process Lasso installer from the landing page, then run the setup wizard.
 2. Launch Process Lasso; the main window opens with the live graphs, the process list and the actions log, and ProBalance is active by default.
@@ -123,6 +127,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
