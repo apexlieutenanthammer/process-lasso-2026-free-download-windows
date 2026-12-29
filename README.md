@@ -32,7 +32,6 @@ The app is free to use indefinitely with a subset of features; the Pro licence a
 
 ## Features
 
-
 - **ProBalance:** Watches for processes that hog the CPU and temporarily lowers their priority, so typing, scrolling and audio keep working under load. Priority is restored once the spike ends, and ProBalance Insights logs every action it took and when.
 - **Permanent CPU affinity and CPU sets:** Assign a program to specific cores once and the rule applies on every launch. CPU Sets are a softer version that lets Windows prefer cores without hard limits, and named affinity presets make per-CCD layouts on Ryzen and Core Ultra systems quick to switch.
 - **Priority and Efficiency Mode rules:** Pin process priority classes, enforce them through the registry when needed, and control Windows 11 Efficiency Mode per process. The rules table also covers I/O priority, GPU priority and CPU preference.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the Process Lasso 2026 19.2.0.
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package is assembled by independent maintainers; Bitsum LLC did not publish or endorse it. Process Lasso and ProBalance are trademarks of Bitsum LLC. Provided as is, no warranty.
@@ -128,9 +126,6 @@ Independent build. This Windows package is assembled by independent maintainers;
 <p align="center">
   <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: process lasso 2026 · process lasso 2026 free download · process lasso 2026 full version · process lasso 2026 offline installer · process lasso 2026 windows 11 · process lasso 2026 windows 10 · process lasso 2026 setup · process lasso 2026 x64*
 
 ## Credits
 
