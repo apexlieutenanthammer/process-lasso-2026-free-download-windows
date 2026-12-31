@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Process Lasso 2026 is the current Windows build of Bitsum's process optimization utility, version 19.2.0.40, published on 6 December 2026. It watches every running process, adjusts CPU priorities in real time to stop a single busy program from freezing the desktop, and applies persistent rules for affinity, priority, power plans and more. Bitsum has shipped the tool since 2003, it is available in 16 languages, and it runs on Windows 7 through 11 plus Windows Server 2012 to 2025.
@@ -24,7 +24,7 @@ The signature feature, ProBalance, throttles the priority of CPU-hungry backgrou
 ![Process Lasso Rules window showing the editable table of process match, CPU affinity, CPU sets, priority class and watchdog columns](screenshots/process-lasso-2026-rules.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -107,7 +107,7 @@ Yes. Rules are stored by the background service and applied when a matching proc
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_process-lasso-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
